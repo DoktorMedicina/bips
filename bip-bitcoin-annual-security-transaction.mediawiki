@@ -1,0 +1,74 @@
+
+BIP: ?
+Layer: Consensus (hard fork)
+Title: Bitcoin Annual Security Transaction
+Authors: DoktorMedicína <zelenka1358@seznam.cz>
+Status: Draft
+Type: Specification
+Assigned: ?
+License: CC0-1.0
+
+= Abstract =
+
+This proposal introduces a mandatory annual Bitcoin security transaction designed to provide an additional, long-term source of revenue for Bitcoin miners.
+
+The mechanism would be introduced alongside a future transition to quantum-resistant Bitcoin addresses.
+
+Each holder would select a specific date and time for their annual transaction when activating the mechanism. Once selected, these settings could not be changed.
+
+At the scheduled time each year, the protocol would automatically initiate a transaction returning the remaining Bitcoin balance to the holder's own address. A predefined percentage of the holdings would be deducted and allocated to miner revenue.
+
+= Motivation =
+
+As Bitcoin block subsidies decrease through successive halvings, long-term miner revenue and network security may increasingly depend on transaction fees.
+
+This proposal introduces an additional source of miner revenue based on the amount of Bitcoin held, rather than ordinary transaction activity.
+
+The idea is comparable to paying an annual fee for storing physical gold in a secure vault. Bitcoin holders benefit from the continuous security of the network and would contribute to maintaining it.
+
+= Specification =
+
+The proposed mechanism consists of the following principles:
+
+* A mandatory annual security transaction.
+* A percentage calculated from the amount of BTC held.
+* The remaining balance is returned to the holder's own address.
+* The deducted amount becomes additional miner revenue.
+* The percentage rate increases with each Bitcoin halving.
+* The exact rates and future adjustments are determined by community consensus.
+
+Normal Bitcoin transaction fees remain unchanged and independent of this mechanism.
+
+No additional bitcoins are created.
+
+The mechanism applies exclusively to Bitcoin addresses that have migrated to the supported quantum-resistant standard. Addresses that do not complete this transition will not be subject to the BAST mechanism.
+
+= Technical Considerations =
+
+Implementation would require modifications to Bitcoin's consensus rules to support the BAST mechanism.
+
+New protocol rules would define how Bitcoin holdings are calculated, how annual security transactions are executed, how selected dates and times are enforced, and how miner revenue is distributed.
+
+The technical implementation must also define how scheduled transactions are executed without requiring the holder to be online at the selected time.
+
+= Rationale =
+
+The proposal aims to establish a predictable source of miner revenue that is independent of ordinary transaction activity.
+
+By linking the contribution to Bitcoin holdings, the mechanism would introduce a different funding model for maintaining the long-term security of the network.
+
+Increasing the percentage rate with each Bitcoin halving would link the mechanism to Bitcoin's existing monetary schedule.
+
+= Backward Compatibility =
+
+The proposed mechanism would require a change to Bitcoin's consensus rules and would not be compatible with existing consensus rules without an upgrade.
+
+Addresses that do not migrate to the supported quantum-resistant standard would remain outside the BAST mechanism.
+
+= Goal =
+
+The goal is to create a sustainable, predictable source of miner revenue, strengthen Bitcoin's long-term Proof-of-Work security and reduce exclusive dependence on ordinary transaction fees, without introducing additional Bitcoin issuance.
+
+= Copyright =
+
+This document is released under the CC0 1.0 Universal license.
